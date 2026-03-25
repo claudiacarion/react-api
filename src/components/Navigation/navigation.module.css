@@ -1,0 +1,14 @@
+.navigation {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.navItem {
+  color: var(--first);
+  font-family: "Macondo", cursive;
+  text-decoration: none;
+}
+
+.navItem:hover {
+  transform: scale(-1, 1);
+}

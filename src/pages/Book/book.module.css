@@ -1,0 +1,8 @@
+.bookSummary {
+  background-color: var(--fourth);
+  border-top-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+  margin: 16px;
+  padding: 16px;
+  text-align: center;
+}

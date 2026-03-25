@@ -1,0 +1,9 @@
+.header {
+  background-color: var(--third);
+  padding: 32px;
+  text-align: center;
+}
+
+.pageTitle {
+  color: var(--first);
+}
